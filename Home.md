@@ -1,19 +1,35 @@
-# csp-adapter-slack
+# csp slack adapter
 
 A [csp](https://github.com/point72/csp) adapter for [slack](https://slack.com)
 
-## Get Started
+[![Build Status](https://github.com/point72/csp-adapter-slack/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/point72/csp-adapter-slack/actions?query=workflow%3A%22Build+Status%22)
+[![GitHub issues](https://img.shields.io/github/issues/point72/csp-adapter-slack.svg)](https://github.com/point72/csp-adapter-slack/issues)
+[![PyPI](https://img.shields.io/pypi/l/csp-adapter-slack.svg)](https://pypi.python.org/pypi/csp-adapter-slack)
+[![PyPI](https://img.shields.io/pypi/v/csp-adapter-slack.svg)](https://pypi.python.org/pypi/csp-adapter-slack)
 
-- [Learn more about csp](https://github.com/Point72/csp)
-- [Install csp-adapter-slack](Installation) and [get started](First-Steps)
+## Features
 
-> [!TIP]
-> Find relevant docs with GitHub’s search function, use `repo:Point72/csp-adapter-slack type:wiki <search terms>` to search the documentation Wiki Pages.
+[More information is available in our wiki](https://github.com/Point72/csp-adapter-slack/wiki)
 
-## Community
+## Chat Framework
 
-- [Contribute](Contribute) to `csp-adapter-slack` and help improve the project
+`csp-chat` is a framework for writing cross-platform, command oriented chat bots.
+It will be released in 2025 with initial support for `Slack`, `Symphony`, and `Discord`.
+
+## Installation
+
+Install with `pip`:
+
+```bash
+pip install csp csp-adapter-slack
+```
+
+Install with `conda`
+
+```bash
+conda install csp csp-adapter-slack -c conda-forge
+```
 
 ## License
 
-`csp-adapter-slack` is licensed under the Apache 2.0 license. See the [LICENSE](https://github.com/Point72/csp-adapter-slack/blob/main/LICENSE) file for details.
+This software is licensed under the Apache 2.0 license. See the [LICENSE](LICENSE) file for details.
